@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=RoboticArm
+Comment=Runs the hello.py script in the virtual environment
+Exec=/home/suprth_05/Desktop/DTL/camera.sh
+Icon=/home/suprth_05/Desktop/DTL/arm.jpg
+Terminal=true
+Type=Application
+
